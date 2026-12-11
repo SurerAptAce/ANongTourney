@@ -1,7 +1,6 @@
 ﻿using Microsoft.Win32;
 using System;
 using System.Collections.Generic;
-using System.Reflection.Metadata;
 using System.Security.Cryptography.X509Certificates;
 
 class program
@@ -9,6 +8,8 @@ class program
     static HashSet<string> ids = new HashSet<string>();
     static Dictionary<string, int> scores = new Dictionary<string, int>();
     static Dictionary<string, string> names = new Dictionary<string, string>();
+
+   
 
     static void Main()
     {
